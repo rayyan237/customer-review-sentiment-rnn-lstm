@@ -38,7 +38,7 @@ Everything is built, trained, evaluated, and ready in this local Git repository.
 ---
 
 ## Step 4: Share LinkedIn Post
-Use `results/training_curves.png` (or a screenshot of your Vercel live demo) as the post image.
+Use `results/linkedin_project_visual.png` as the post image.
 
 ### Ready-to-Use LinkedIn Post Copy
 > Excited to share my Deep Learning semester project: **Customer Review Sentiment Classification — Vanilla RNN vs. LSTM From Scratch**!
