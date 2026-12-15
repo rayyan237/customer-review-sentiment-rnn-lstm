@@ -19,3 +19,4 @@ web/.vercel/
 # OS
 .DS_Store
 Thumbs.db
+presentation/_build/
