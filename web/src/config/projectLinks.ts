@@ -11,7 +11,7 @@ export const PROJECT_LINKS = {
     "https://youtu.be/9YU15o7LULI",
   linkedinPost:
     process.env.NEXT_PUBLIC_LINKEDIN_URL ||
-    "https://www.linkedin.com/in/YOUR_PROFILE",
+    "https://lnkd.in/p/dhzDnrxN",
   reportPath: "/report",
   presentationPath: "/presentation",
   authorName: process.env.NEXT_PUBLIC_AUTHOR_NAME || "Deep Learning Semester Project",

@@ -10,7 +10,7 @@ A Deep Learning semester project comparing a **basic Vanilla RNN** and an **LSTM
 - **Project Report:** [`report/project_report.md`](report/project_report.md) (also rendered at `/report` in the web app)
 - **Presentation Slides & Script:** [`presentation/Customer_Review_Sentiment_RNN_vs_LSTM.pptx`](presentation/Customer_Review_Sentiment_RNN_vs_LSTM.pptx) | [`presentation/voiceover_script.md`](presentation/voiceover_script.md)
 - **YouTube Presentation Video:** https://youtu.be/9YU15o7LULI
-- **LinkedIn Post:** *(Add your LinkedIn URL after posting)*
+- **LinkedIn Post:** https://lnkd.in/p/dhzDnrxN
 
 ---
 

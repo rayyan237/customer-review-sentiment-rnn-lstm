@@ -69,7 +69,7 @@ Project Title: Customer Review Sentiment Classification (Vanilla RNN vs. LSTM Fr
 2. Live Vercel Web Demo: https://customer-review-sentiment-rnn-lstm.vercel.app/
 3. Project Report: https://customer-review-sentiment-rnn-lstm.vercel.app/report  (also at https://github.com/rayyan237/customer-review-sentiment-rnn-lstm/blob/main/report/project_report.md)
 4. Narrated Presentation Video (YouTube): https://youtu.be/9YU15o7LULI
-5. LinkedIn Post: <YOUR_LINKEDIN_POST_URL>
+5. LinkedIn Post: https://lnkd.in/p/dhzDnrxN
 ```
 
 ### Final Verification Before Clicking Submit
