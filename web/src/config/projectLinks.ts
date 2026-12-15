@@ -5,7 +5,7 @@
 export const PROJECT_LINKS = {
   githubRepo:
     process.env.NEXT_PUBLIC_GITHUB_URL ||
-    "https://github.com/YOUR_USERNAME/customer-review-sentiment-rnn-lstm",
+    "https://github.com/rayyan237/customer-review-sentiment-rnn-lstm",
   youtubeVideo:
     process.env.NEXT_PUBLIC_YOUTUBE_URL ||
     "https://www.youtube.com/watch?v=YOUR_VIDEO_ID",

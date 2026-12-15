@@ -5,6 +5,7 @@ A Deep Learning semester project comparing a **basic Vanilla RNN** and an **LSTM
 ---
 
 ## Quick Links
+- **Public GitHub Repository:** https://github.com/rayyan237/customer-review-sentiment-rnn-lstm
 - **Live Vercel Web Demo:** *(Add your Vercel deployment URL after deploying `web/`)*
 - **Project Report:** [`report/project_report.md`](report/project_report.md) (also rendered at `/report` in the web app)
 - **Presentation Slides & Script:** [`presentation/Customer_Review_Sentiment_RNN_vs_LSTM.pptx`](presentation/Customer_Review_Sentiment_RNN_vs_LSTM.pptx) | [`presentation/voiceover_script.md`](presentation/voiceover_script.md)
