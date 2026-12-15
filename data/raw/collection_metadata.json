@@ -1,0 +1,42 @@
+{
+  "source": "Google Play Store (via google-play-scraper)",
+  "language": "en",
+  "country": "us",
+  "sort_order": "MOST_RELEVANT",
+  "ratings_sampled": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "target_per_rating_per_app": 250,
+  "collected_at_utc": "2026-12-15T13:29:40.871896+00:00",
+  "total_raw_rows": 5000,
+  "apps": [
+    {
+      "app_id": "com.amazon.mShop.android.shopping",
+      "app_name": "Amazon Shopping",
+      "collected_rows": 1000
+    },
+    {
+      "app_id": "com.ebay.mobile",
+      "app_name": "eBay",
+      "collected_rows": 1000
+    },
+    {
+      "app_id": "com.walmart.android",
+      "app_name": "Walmart",
+      "collected_rows": 1000
+    },
+    {
+      "app_id": "com.alibaba.aliexpresshd",
+      "app_name": "AliExpress",
+      "collected_rows": 1000
+    },
+    {
+      "app_id": "com.einnovation.temu",
+      "app_name": "Temu",
+      "collected_rows": 1000
+    }
+  ]
+}

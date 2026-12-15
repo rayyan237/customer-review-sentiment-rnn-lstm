@@ -1,0 +1,20 @@
+{
+  "model_type": "lstm",
+  "vocab_size": 4747,
+  "max_seq_len": 80,
+  "config": {
+    "seed": 42,
+    "embed_dim": 48,
+    "hidden_dim": 64,
+    "dropout": 0.3,
+    "batch_size": 64,
+    "lr": 0.0025,
+    "weight_decay": 0.0001,
+    "epochs": 18,
+    "grad_clip": 1.0
+  },
+  "best_epoch": 4,
+  "best_val_f1": 0.8273,
+  "best_val_loss": 0.40976,
+  "param_count": 256849
+}

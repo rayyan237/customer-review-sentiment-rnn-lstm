@@ -1,0 +1,122 @@
+[
+  {
+    "category": "LSTM Correct / RNN Failed",
+    "app_name": "eBay",
+    "rating": 2,
+    "true_label": "Negative",
+    "token_count": 101,
+    "review_text": "App is really good for buying but if you are a seller prepare for some kind of BS from eBay. I have only ever had problems selling on eBay and it was always from them not a customer. I just put something for sale and it goes against there terms so they delete it but it is listed by someone else that sells more and has a higher reputation and it doesn't get taken down. It really is one sided and there is no way to fight it so you are just left to sit a wonder what you did wrong.",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9749,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.4101
+  },
+  {
+    "category": "LSTM Correct / RNN Failed",
+    "app_name": "Walmart",
+    "rating": 1,
+    "true_label": "Negative",
+    "token_count": 98,
+    "review_text": "we NEED a DEDICATED and EASY TO LOCATE scan n go button on the home menu! none of this hidden menu or \"pray it loads\" bs! for the last week I have been unable to use scan n go simply because the store mode menu never loads after the app opens and scan n go doesn't appear in the main item scan! if we're going to pay for a service I expect to use it. update: followed your steps, still cannot get fixed. will be reaching out to customer service. 1 star in the meantime.",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9643,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.261
+  },
+  {
+    "category": "LSTM Correct / RNN Failed",
+    "app_name": "Temu",
+    "rating": 1,
+    "true_label": "Negative",
+    "token_count": 96,
+    "review_text": "!!!Warning!!! Temu has changed very little. They take the word of a third party seller instead of looking at the proof with their own eyes. False advertising is not a good business tactic to stand behind. When the advertisement says one pack in the description and then claims a pack is 32 but only get one of the 32 it is a problem. They are allowing these vendors to take advantage of and steal from customers by using outright lies and deceptive ads. Word of advice people, shop online elsewhere.",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9157,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.0648
+  },
+  {
+    "category": "Both Correct (Positive)",
+    "app_name": "Temu",
+    "rating": 5,
+    "true_label": "Positive",
+    "token_count": 46,
+    "review_text": "You HAVE to read the sizes and measurements and order accordingly. Little stuff is great and only had a few issues due to shipping. Some of the clothing is great. Once again, read and research before ordering. They are great with easy refunds and shipping back.",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9818,
+    "lstm_pred": "Positive",
+    "lstm_prob_positive": 0.9925
+  },
+  {
+    "category": "Both Correct (Positive)",
+    "app_name": "eBay",
+    "rating": 4,
+    "true_label": "Positive",
+    "token_count": 52,
+    "review_text": "Ebay app is a very easy app to navigate through! I can always find the items I am looking for at a good price with usually quick shipping! I have been using Ebay since it started & I have bought a ton of stuff! Thank You Ebay!!!",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9832,
+    "lstm_pred": "Positive",
+    "lstm_prob_positive": 0.9907
+  },
+  {
+    "category": "Both Correct (Negative)",
+    "app_name": "eBay",
+    "rating": 2,
+    "true_label": "Negative",
+    "token_count": 67,
+    "review_text": "The AI integration sucks. every time I try to contact a seller it takes me to a ebay log in page, I'M ALREADY LOGGED IN! Then if I click on log in with app thinking that'll work, it just shows a phone with a spinning loading thing and it never does anything. Why do all these developers have to ruin apps with AI garbage??",
+    "rnn_pred": "Negative",
+    "rnn_prob_positive": 0.0054,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.035
+  },
+  {
+    "category": "Both Correct (Negative)",
+    "app_name": "Amazon Shopping",
+    "rating": 1,
+    "true_label": "Negative",
+    "token_count": 91,
+    "review_text": "Canceled Prime a while back, and since then I have to pay \u00a35 for next day delivery. Problem is, they don't deliver next day, you will sit by your window all day and they'll send you a message saying \"Delivery attempted\", no van, no ring on the doorbell, nothing. The tracking has become useless, it will say you're the next delivery and then nothing, no one shows up. Cancelling Prime was due to the ads on Prime Video. Now I'll just skip Amazon all together. eBay, Temu, Alibaba all offer same.",
+    "rnn_pred": "Negative",
+    "rnn_prob_positive": 0.0057,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.0367
+  },
+  {
+    "category": "RNN Correct / LSTM Failed",
+    "app_name": "Temu",
+    "rating": 4,
+    "true_label": "Positive",
+    "token_count": 93,
+    "review_text": "when I purchase items from UK stockiest it's good and pricing is good too. but some companies use evri and not great at delivery on time or communication. this is the delivery company problem not temu. temu has lots of choice, just be careful with how you order as it can be confusing. like when on the promoting page and cart is separate from main temu account. I had a problem refund done straight away but lost money because of delivery costs etc. to be honest it's the same with most online shop",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.9721,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.264
+  },
+  {
+    "category": "Both Struggled",
+    "app_name": "AliExpress",
+    "rating": 2,
+    "true_label": "Negative",
+    "token_count": 114,
+    "review_text": "I am not happy with the way the team handle dispute. It is apparent that the seller sent the item to the wrong person (name and address) and I have email from the post office to prove it but they only based on the tracker that said the item had arrived at the post office and said I had to pick it up at the post office. How can I pick it up? It is not in my name. I appealed several time but no update. My recent purchases (3 items) have not arrived even after 2 months. I think that's it for me with Aliexpress. It used to be good until now \ud83d\ude1e",
+    "rnn_pred": "Positive",
+    "rnn_prob_positive": 0.7652,
+    "lstm_pred": "Positive",
+    "lstm_prob_positive": 0.8571
+  },
+  {
+    "category": "Both Struggled",
+    "app_name": "Walmart",
+    "rating": 4,
+    "true_label": "Positive",
+    "token_count": 108,
+    "review_text": "Edit: The app has been fixed insofar as the camera working. However, I still cannot use mobile pay in the store. I have to use my balance online which is annoying. I use this app all the time, or I did until the camera stopped working in it. It's bad enough that I cannot scan receipts and products but now I can no longer use mobile pay either. At least if it could be put on a savings catcher gift card again I could use that but, alas, it is not meant to be. I'm giving it one star. If the app gets fixed, so will the rating.",
+    "rnn_pred": "Negative",
+    "rnn_prob_positive": 0.0388,
+    "lstm_pred": "Negative",
+    "lstm_prob_positive": 0.1353
+  }
+]

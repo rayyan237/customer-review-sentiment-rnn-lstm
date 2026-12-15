@@ -1,0 +1,97 @@
+{
+  "test_set_size": 750,
+  "rnn": {
+    "accuracy": 0.8213,
+    "precision": 0.8114,
+    "recall": 0.8373,
+    "f1": 0.8241,
+    "roc_auc": 0.8636,
+    "confusion_matrix": [
+      [
+        302,
+        73
+      ],
+      [
+        61,
+        314
+      ]
+    ],
+    "model_type": "rnn",
+    "best_epoch": 6,
+    "param_count": 235153,
+    "by_length": {
+      "short_5_15": {
+        "count": 26,
+        "accuracy": 0.9615,
+        "f1": 0.9787
+      },
+      "medium_16_35": {
+        "count": 108,
+        "accuracy": 0.8426,
+        "f1": 0.9029
+      },
+      "long_36_plus": {
+        "count": 616,
+        "accuracy": 0.8117,
+        "f1": 0.7852
+      }
+    }
+  },
+  "lstm": {
+    "accuracy": 0.8453,
+    "precision": 0.8509,
+    "recall": 0.8373,
+    "f1": 0.8441,
+    "roc_auc": 0.9136,
+    "confusion_matrix": [
+      [
+        320,
+        55
+      ],
+      [
+        61,
+        314
+      ]
+    ],
+    "model_type": "lstm",
+    "best_epoch": 4,
+    "param_count": 256849,
+    "by_length": {
+      "short_5_15": {
+        "count": 26,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "medium_16_35": {
+        "count": 108,
+        "accuracy": 0.8519,
+        "f1": 0.9121
+      },
+      "long_36_plus": {
+        "count": 616,
+        "accuracy": 0.8377,
+        "f1": 0.8054
+      }
+    }
+  },
+  "training_summary": {
+    "rnn": {
+      "model_type": "rnn",
+      "param_count": 235153,
+      "best_epoch": 6,
+      "best_val_f1": 0.813,
+      "best_val_loss": 0.59049,
+      "training_seconds": 54.04,
+      "checkpoint": "models\\rnn_best.npz"
+    },
+    "lstm": {
+      "model_type": "lstm",
+      "param_count": 256849,
+      "best_epoch": 4,
+      "best_val_f1": 0.8273,
+      "best_val_loss": 0.40976,
+      "training_seconds": 186.85,
+      "checkpoint": "models\\lstm_best.npz"
+    }
+  }
+}

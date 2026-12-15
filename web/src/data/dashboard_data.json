@@ -1,0 +1,618 @@
+{
+  "collection_metadata": {
+    "source": "Google Play Store (via google-play-scraper)",
+    "language": "en",
+    "country": "us",
+    "sort_order": "MOST_RELEVANT",
+    "ratings_sampled": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "target_per_rating_per_app": 250,
+    "collected_at_utc": "2026-12-15T13:29:40.871896+00:00",
+    "total_raw_rows": 5000,
+    "apps": [
+      {
+        "app_id": "com.amazon.mShop.android.shopping",
+        "app_name": "Amazon Shopping",
+        "collected_rows": 1000
+      },
+      {
+        "app_id": "com.ebay.mobile",
+        "app_name": "eBay",
+        "collected_rows": 1000
+      },
+      {
+        "app_id": "com.walmart.android",
+        "app_name": "Walmart",
+        "collected_rows": 1000
+      },
+      {
+        "app_id": "com.alibaba.aliexpresshd",
+        "app_name": "AliExpress",
+        "collected_rows": 1000
+      },
+      {
+        "app_id": "com.einnovation.temu",
+        "app_name": "Temu",
+        "collected_rows": 1000
+      }
+    ]
+  },
+  "dataset_summary": {
+    "random_seed": 42,
+    "raw_count": 5000,
+    "after_deduplication": 5000,
+    "after_length_and_ascii_filter": 4999,
+    "balanced_total": 4998,
+    "class_balance": {
+      "negative_0": 2499,
+      "positive_1": 2499
+    },
+    "splits": {
+      "train": 3498,
+      "val": 750,
+      "test": 750
+    },
+    "token_length_stats": {
+      "min": 5,
+      "median": 63.0,
+      "mean": 62.51,
+      "p90": 93.0,
+      "max": 292
+    },
+    "vocab_size": 4747,
+    "max_seq_len": 80,
+    "apps_breakdown": {
+      "Walmart": 1000,
+      "Amazon Shopping": 1000,
+      "Temu": 1000,
+      "AliExpress": 999,
+      "eBay": 999
+    }
+  },
+  "training_history": {
+    "config": {
+      "seed": 42,
+      "embed_dim": 48,
+      "hidden_dim": 64,
+      "dropout": 0.3,
+      "batch_size": 64,
+      "lr": 0.0025,
+      "weight_decay": 0.0001,
+      "epochs": 18,
+      "grad_clip": 1.0
+    },
+    "rnn": {
+      "model_type": "rnn",
+      "param_count": 235153,
+      "best_epoch": 6,
+      "best_val_f1": 0.813,
+      "best_val_loss": 0.59049,
+      "training_seconds": 54.04,
+      "checkpoint": "models\\rnn_best.npz",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.70463,
+          "train_acc": 0.5409,
+          "val_loss": 0.68327,
+          "val_acc": 0.548,
+          "val_f1": 0.666
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.61521,
+          "train_acc": 0.6658,
+          "val_loss": 0.52584,
+          "val_acc": 0.756,
+          "val_f1": 0.7223
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.40036,
+          "train_acc": 0.8228,
+          "val_loss": 0.60363,
+          "val_acc": 0.7387,
+          "val_f1": 0.7763
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.32677,
+          "train_acc": 0.8656,
+          "val_loss": 0.497,
+          "val_acc": 0.7693,
+          "val_f1": 0.7633
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2827,
+          "train_acc": 0.8939,
+          "val_loss": 0.62686,
+          "val_acc": 0.7027,
+          "val_f1": 0.7244
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.20323,
+          "train_acc": 0.9197,
+          "val_loss": 0.59049,
+          "val_acc": 0.808,
+          "val_f1": 0.813
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.15505,
+          "train_acc": 0.9377,
+          "val_loss": 0.72788,
+          "val_acc": 0.7987,
+          "val_f1": 0.8026
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.11684,
+          "train_acc": 0.9554,
+          "val_loss": 0.66861,
+          "val_acc": 0.7507,
+          "val_f1": 0.7476
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.10816,
+          "train_acc": 0.9643,
+          "val_loss": 0.73398,
+          "val_acc": 0.7707,
+          "val_f1": 0.7707
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.08602,
+          "train_acc": 0.9688,
+          "val_loss": 0.70964,
+          "val_acc": 0.768,
+          "val_f1": 0.7746
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.07341,
+          "train_acc": 0.9726,
+          "val_loss": 0.89351,
+          "val_acc": 0.7787,
+          "val_f1": 0.7893
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.07654,
+          "train_acc": 0.9734,
+          "val_loss": 0.86061,
+          "val_acc": 0.7347,
+          "val_f1": 0.7419
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.05086,
+          "train_acc": 0.9834,
+          "val_loss": 0.92747,
+          "val_acc": 0.7133,
+          "val_f1": 0.701
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.04867,
+          "train_acc": 0.9834,
+          "val_loss": 0.96993,
+          "val_acc": 0.7693,
+          "val_f1": 0.758
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.05887,
+          "train_acc": 0.9814,
+          "val_loss": 0.94969,
+          "val_acc": 0.76,
+          "val_f1": 0.7521
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.0538,
+          "train_acc": 0.9828,
+          "val_loss": 0.93581,
+          "val_acc": 0.7493,
+          "val_f1": 0.7466
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.03499,
+          "train_acc": 0.9871,
+          "val_loss": 0.97306,
+          "val_acc": 0.756,
+          "val_f1": 0.749
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.02993,
+          "train_acc": 0.9906,
+          "val_loss": 1.02821,
+          "val_acc": 0.7813,
+          "val_f1": 0.7741
+        }
+      ]
+    },
+    "lstm": {
+      "model_type": "lstm",
+      "param_count": 256849,
+      "best_epoch": 4,
+      "best_val_f1": 0.8273,
+      "best_val_loss": 0.40976,
+      "training_seconds": 186.85,
+      "checkpoint": "models\\lstm_best.npz",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.58418,
+          "train_acc": 0.697,
+          "val_loss": 0.48941,
+          "val_acc": 0.804,
+          "val_f1": 0.8178
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.40741,
+          "train_acc": 0.8413,
+          "val_loss": 0.42824,
+          "val_acc": 0.8053,
+          "val_f1": 0.7808
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.31264,
+          "train_acc": 0.8825,
+          "val_loss": 0.42102,
+          "val_acc": 0.8253,
+          "val_f1": 0.8237
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.25176,
+          "train_acc": 0.9154,
+          "val_loss": 0.40976,
+          "val_acc": 0.828,
+          "val_f1": 0.8273
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.18871,
+          "train_acc": 0.9351,
+          "val_loss": 0.49058,
+          "val_acc": 0.804,
+          "val_f1": 0.8137
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.17238,
+          "train_acc": 0.9431,
+          "val_loss": 0.61233,
+          "val_acc": 0.8093,
+          "val_f1": 0.8145
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.13559,
+          "train_acc": 0.9548,
+          "val_loss": 0.52258,
+          "val_acc": 0.808,
+          "val_f1": 0.8105
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.12269,
+          "train_acc": 0.9626,
+          "val_loss": 0.67697,
+          "val_acc": 0.812,
+          "val_f1": 0.8055
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.09876,
+          "train_acc": 0.9691,
+          "val_loss": 0.69122,
+          "val_acc": 0.8013,
+          "val_f1": 0.8135
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.09842,
+          "train_acc": 0.9686,
+          "val_loss": 0.56909,
+          "val_acc": 0.8173,
+          "val_f1": 0.8171
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.066,
+          "train_acc": 0.9777,
+          "val_loss": 0.6977,
+          "val_acc": 0.808,
+          "val_f1": 0.813
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.07494,
+          "train_acc": 0.9763,
+          "val_loss": 0.7185,
+          "val_acc": 0.8093,
+          "val_f1": 0.8054
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.06295,
+          "train_acc": 0.9817,
+          "val_loss": 0.73276,
+          "val_acc": 0.816,
+          "val_f1": 0.8145
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.05991,
+          "train_acc": 0.9831,
+          "val_loss": 0.7194,
+          "val_acc": 0.7947,
+          "val_f1": 0.8041
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.03681,
+          "train_acc": 0.9886,
+          "val_loss": 0.72772,
+          "val_acc": 0.8213,
+          "val_f1": 0.8228
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.03801,
+          "train_acc": 0.986,
+          "val_loss": 0.81066,
+          "val_acc": 0.7893,
+          "val_f1": 0.7964
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.04179,
+          "train_acc": 0.9868,
+          "val_loss": 0.74206,
+          "val_acc": 0.8,
+          "val_f1": 0.8052
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.04804,
+          "train_acc": 0.9826,
+          "val_loss": 0.76614,
+          "val_acc": 0.8027,
+          "val_f1": 0.8058
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "test_set_size": 750,
+    "rnn": {
+      "accuracy": 0.8213,
+      "precision": 0.8114,
+      "recall": 0.8373,
+      "f1": 0.8241,
+      "roc_auc": 0.8636,
+      "confusion_matrix": [
+        [
+          302,
+          73
+        ],
+        [
+          61,
+          314
+        ]
+      ],
+      "model_type": "rnn",
+      "best_epoch": 6,
+      "param_count": 235153,
+      "by_length": {
+        "short_5_15": {
+          "count": 26,
+          "accuracy": 0.9615,
+          "f1": 0.9787
+        },
+        "medium_16_35": {
+          "count": 108,
+          "accuracy": 0.8426,
+          "f1": 0.9029
+        },
+        "long_36_plus": {
+          "count": 616,
+          "accuracy": 0.8117,
+          "f1": 0.7852
+        }
+      }
+    },
+    "lstm": {
+      "accuracy": 0.8453,
+      "precision": 0.8509,
+      "recall": 0.8373,
+      "f1": 0.8441,
+      "roc_auc": 0.9136,
+      "confusion_matrix": [
+        [
+          320,
+          55
+        ],
+        [
+          61,
+          314
+        ]
+      ],
+      "model_type": "lstm",
+      "best_epoch": 4,
+      "param_count": 256849,
+      "by_length": {
+        "short_5_15": {
+          "count": 26,
+          "accuracy": 1.0,
+          "f1": 1.0
+        },
+        "medium_16_35": {
+          "count": 108,
+          "accuracy": 0.8519,
+          "f1": 0.9121
+        },
+        "long_36_plus": {
+          "count": 616,
+          "accuracy": 0.8377,
+          "f1": 0.8054
+        }
+      }
+    },
+    "training_summary": {
+      "rnn": {
+        "model_type": "rnn",
+        "param_count": 235153,
+        "best_epoch": 6,
+        "best_val_f1": 0.813,
+        "best_val_loss": 0.59049,
+        "training_seconds": 54.04,
+        "checkpoint": "models\\rnn_best.npz"
+      },
+      "lstm": {
+        "model_type": "lstm",
+        "param_count": 256849,
+        "best_epoch": 4,
+        "best_val_f1": 0.8273,
+        "best_val_loss": 0.40976,
+        "training_seconds": 186.85,
+        "checkpoint": "models\\lstm_best.npz"
+      }
+    }
+  },
+  "example_predictions": [
+    {
+      "category": "LSTM Correct / RNN Failed",
+      "app_name": "eBay",
+      "rating": 2,
+      "true_label": "Negative",
+      "token_count": 101,
+      "review_text": "App is really good for buying but if you are a seller prepare for some kind of BS from eBay. I have only ever had problems selling on eBay and it was always from them not a customer. I just put something for sale and it goes against there terms so they delete it but it is listed by someone else that sells more and has a higher reputation and it doesn't get taken down. It really is one sided and there is no way to fight it so you are just left to sit a wonder what you did wrong.",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9749,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.4101
+    },
+    {
+      "category": "LSTM Correct / RNN Failed",
+      "app_name": "Walmart",
+      "rating": 1,
+      "true_label": "Negative",
+      "token_count": 98,
+      "review_text": "we NEED a DEDICATED and EASY TO LOCATE scan n go button on the home menu! none of this hidden menu or \"pray it loads\" bs! for the last week I have been unable to use scan n go simply because the store mode menu never loads after the app opens and scan n go doesn't appear in the main item scan! if we're going to pay for a service I expect to use it. update: followed your steps, still cannot get fixed. will be reaching out to customer service. 1 star in the meantime.",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9643,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.261
+    },
+    {
+      "category": "LSTM Correct / RNN Failed",
+      "app_name": "Temu",
+      "rating": 1,
+      "true_label": "Negative",
+      "token_count": 96,
+      "review_text": "!!!Warning!!! Temu has changed very little. They take the word of a third party seller instead of looking at the proof with their own eyes. False advertising is not a good business tactic to stand behind. When the advertisement says one pack in the description and then claims a pack is 32 but only get one of the 32 it is a problem. They are allowing these vendors to take advantage of and steal from customers by using outright lies and deceptive ads. Word of advice people, shop online elsewhere.",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9157,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.0648
+    },
+    {
+      "category": "Both Correct (Positive)",
+      "app_name": "Temu",
+      "rating": 5,
+      "true_label": "Positive",
+      "token_count": 46,
+      "review_text": "You HAVE to read the sizes and measurements and order accordingly. Little stuff is great and only had a few issues due to shipping. Some of the clothing is great. Once again, read and research before ordering. They are great with easy refunds and shipping back.",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9818,
+      "lstm_pred": "Positive",
+      "lstm_prob_positive": 0.9925
+    },
+    {
+      "category": "Both Correct (Positive)",
+      "app_name": "eBay",
+      "rating": 4,
+      "true_label": "Positive",
+      "token_count": 52,
+      "review_text": "Ebay app is a very easy app to navigate through! I can always find the items I am looking for at a good price with usually quick shipping! I have been using Ebay since it started & I have bought a ton of stuff! Thank You Ebay!!!",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9832,
+      "lstm_pred": "Positive",
+      "lstm_prob_positive": 0.9907
+    },
+    {
+      "category": "Both Correct (Negative)",
+      "app_name": "eBay",
+      "rating": 2,
+      "true_label": "Negative",
+      "token_count": 67,
+      "review_text": "The AI integration sucks. every time I try to contact a seller it takes me to a ebay log in page, I'M ALREADY LOGGED IN! Then if I click on log in with app thinking that'll work, it just shows a phone with a spinning loading thing and it never does anything. Why do all these developers have to ruin apps with AI garbage??",
+      "rnn_pred": "Negative",
+      "rnn_prob_positive": 0.0054,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.035
+    },
+    {
+      "category": "Both Correct (Negative)",
+      "app_name": "Amazon Shopping",
+      "rating": 1,
+      "true_label": "Negative",
+      "token_count": 91,
+      "review_text": "Canceled Prime a while back, and since then I have to pay \u00a35 for next day delivery. Problem is, they don't deliver next day, you will sit by your window all day and they'll send you a message saying \"Delivery attempted\", no van, no ring on the doorbell, nothing. The tracking has become useless, it will say you're the next delivery and then nothing, no one shows up. Cancelling Prime was due to the ads on Prime Video. Now I'll just skip Amazon all together. eBay, Temu, Alibaba all offer same.",
+      "rnn_pred": "Negative",
+      "rnn_prob_positive": 0.0057,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.0367
+    },
+    {
+      "category": "RNN Correct / LSTM Failed",
+      "app_name": "Temu",
+      "rating": 4,
+      "true_label": "Positive",
+      "token_count": 93,
+      "review_text": "when I purchase items from UK stockiest it's good and pricing is good too. but some companies use evri and not great at delivery on time or communication. this is the delivery company problem not temu. temu has lots of choice, just be careful with how you order as it can be confusing. like when on the promoting page and cart is separate from main temu account. I had a problem refund done straight away but lost money because of delivery costs etc. to be honest it's the same with most online shop",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.9721,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.264
+    },
+    {
+      "category": "Both Struggled",
+      "app_name": "AliExpress",
+      "rating": 2,
+      "true_label": "Negative",
+      "token_count": 114,
+      "review_text": "I am not happy with the way the team handle dispute. It is apparent that the seller sent the item to the wrong person (name and address) and I have email from the post office to prove it but they only based on the tracker that said the item had arrived at the post office and said I had to pick it up at the post office. How can I pick it up? It is not in my name. I appealed several time but no update. My recent purchases (3 items) have not arrived even after 2 months. I think that's it for me with Aliexpress. It used to be good until now \ud83d\ude1e",
+      "rnn_pred": "Positive",
+      "rnn_prob_positive": 0.7652,
+      "lstm_pred": "Positive",
+      "lstm_prob_positive": 0.8571
+    },
+    {
+      "category": "Both Struggled",
+      "app_name": "Walmart",
+      "rating": 4,
+      "true_label": "Positive",
+      "token_count": 108,
+      "review_text": "Edit: The app has been fixed insofar as the camera working. However, I still cannot use mobile pay in the store. I have to use my balance online which is annoying. I use this app all the time, or I did until the camera stopped working in it. It's bad enough that I cannot scan receipts and products but now I can no longer use mobile pay either. At least if it could be put on a savings catcher gift card again I could use that but, alas, it is not meant to be. I'm giving it one star. If the app gets fixed, so will the rating.",
+      "rnn_pred": "Negative",
+      "rnn_prob_positive": 0.0388,
+      "lstm_pred": "Negative",
+      "lstm_prob_positive": 0.1353
+    }
+  ]
+}
