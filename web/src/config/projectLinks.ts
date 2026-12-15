@@ -8,7 +8,7 @@ export const PROJECT_LINKS = {
     "https://github.com/rayyan237/customer-review-sentiment-rnn-lstm",
   youtubeVideo:
     process.env.NEXT_PUBLIC_YOUTUBE_URL ||
-    "https://www.youtube.com/watch?v=YOUR_VIDEO_ID",
+    "https://youtu.be/9YU15o7LULI",
   linkedinPost:
     process.env.NEXT_PUBLIC_LINKEDIN_URL ||
     "https://www.linkedin.com/in/YOUR_PROFILE",
