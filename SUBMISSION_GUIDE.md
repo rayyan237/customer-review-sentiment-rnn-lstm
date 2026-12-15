@@ -49,9 +49,9 @@ Use `results/training_curves.png` (or a screenshot of your Vercel live demo) as 
 > - **Results (Held-Out Test Set, N=750):** LSTM outperformed Vanilla RNN across Accuracy (**84.53%** vs. **82.13%**), F1-Score (**84.41%** vs. **82.41%**), and ROC-AUC (**0.9136** vs. **0.8636**), especially on long multi-clause reviews where early praise turns into late complaints.
 >
 > Check out the interactive live demo (running the trained weights directly in the browser!), full code, report, and video walkthrough:
-> - Live Demo (Vercel): <YOUR_VERCEL_URL>
-> - GitHub Repository: <YOUR_GITHUB_URL>
-> - Video Walkthrough (YouTube): <YOUR_YOUTUBE_URL>
+> - Live Demo (Vercel): https://customer-review-sentiment-rnn-lstm.vercel.app/
+> - GitHub Repository: https://github.com/rayyan237/customer-review-sentiment-rnn-lstm
+> - Video Walkthrough (YouTube): https://youtu.be/9YU15o7LULI
 >
 > Special thanks to @<TAG_YOUR_INSTRUCTOR> for guiding us through sequence modeling and Deep Learning fundamentals!
 >
@@ -65,10 +65,10 @@ Paste the following into the LMS Online Text submission (after verifying every l
 ```text
 Project Title: Customer Review Sentiment Classification (Vanilla RNN vs. LSTM From Scratch)
 
-1. Public GitHub Repository: <YOUR_GITHUB_URL>
-2. Live Vercel Web Demo: <YOUR_VERCEL_URL>
-3. Project Report: <YOUR_VERCEL_URL>/report  (also at <YOUR_GITHUB_URL>/blob/main/report/project_report.md)
-4. Narrated Presentation Video (YouTube): <YOUR_YOUTUBE_URL>
+1. Public GitHub Repository: https://github.com/rayyan237/customer-review-sentiment-rnn-lstm
+2. Live Vercel Web Demo: https://customer-review-sentiment-rnn-lstm.vercel.app/
+3. Project Report: https://customer-review-sentiment-rnn-lstm.vercel.app/report  (also at https://github.com/rayyan237/customer-review-sentiment-rnn-lstm/blob/main/report/project_report.md)
+4. Narrated Presentation Video (YouTube): https://youtu.be/9YU15o7LULI
 5. LinkedIn Post: <YOUR_LINKEDIN_POST_URL>
 ```
 
